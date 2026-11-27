@@ -43,3 +43,7 @@ Thumbs.db
 *.swp
 *.swo
 
+# Local study skill & generated study guides
+.agent/skills/explicacao-didatica/
+decisoes-tecnicas/
+
