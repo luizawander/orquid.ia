@@ -1,4 +1,4 @@
-# Herbar.ia
+# Orquid.ia
 
 Aplicativo mobile assistente de cuidado de plantas e identificação de espécies via câmera, com guia de cuidados (rega, luz, substrato, toxicidade para pets) e lembretes de manutenção.
 
